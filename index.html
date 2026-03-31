@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaktipeeth Darshan — Sacred Pilgrimage of the Divine Goddess</title>
+    <meta name="description" content="Explore the 51 sacred Shaktipeeths — ancient pilgrimage sites of Goddess Shakti across the Indian subcontinent. Plan your spiritual journey with our interactive guide.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;900&family=Outfit:wght@300;400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='80' font-size='80'>🕉️</text></svg>" type="image/svg+xml">
+</head>
+<body>
+    <!-- Floating Particles Background -->
+    <div id="particles-canvas" aria-hidden="true"></div>
+
+    <!-- Navigation -->
+    <nav id="main-nav" class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">🕉️</span>
+                <span class="logo-text">ShaktiPeeth <span class="logo-subtitle">Darshan</span></span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#shaktipeeths" class="nav-link">Shaktipeeths</a></li>
+                <li><a href="#mythology" class="nav-link">Mythology</a></li>
+                <li><a href="#travel" class="nav-link">Travel Guide</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+            <div class="hero-mandala" aria-hidden="true"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">🙏 Sacred Pilgrimage Journey</div>
+            <h1 class="hero-title">
+                <span class="title-sanskrit">॥ शक्तिपीठ दर्शन ॥</span>
+                <span class="title-english">Discover the <span class="highlight">51 Sacred</span> Shaktipeeths</span>
+            </h1>
+            <p class="hero-description">
+                Embark on a divine journey across the Indian subcontinent to the ancient seats of Goddess Shakti — 
+                where mythology meets timeless devotion, and every temple tells a story of cosmic power.
+            </p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="51">0</span>
+                    <span class="stat-label">Sacred Sites</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="7">0</span>
+                    <span class="stat-label">Countries</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="5000">0</span>
+                    <span class="stat-label">Years of History</span>
+                </div>
+            </div>
+            <div class="hero-actions">
+                <a href="#shaktipeeths" class="btn btn-primary">
+                    <span>Explore Shaktipeeths</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#mythology" class="btn btn-secondary">
+                    <span>Read the Legend</span>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator" aria-hidden="true">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">About Shaktipeeths</span>
+                <h2 class="section-title">The Divine Seats of <span class="highlight">Goddess Shakti</span></h2>
+                <p class="section-subtitle">Ancient temples that mark where the body parts of Goddess Sati fell to Earth</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card glass-card">
+                    <div class="about-icon">🛕</div>
+                    <h3>Sacred Origins</h3>
+                    <p>Shaktipeeths are sacred abodes of the Hindu Goddess Shakti, formed during the cosmic dance of Lord Shiva carrying the body of Goddess Sati. Each site marks where a body part or ornament fell.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon">📿</div>
+                    <h3>Spiritual Significance</h3>
+                    <p>These temples represent the immense power of the Divine Feminine. Pilgrims visit to seek blessings, spiritual awakening, and liberation. Each Shaktipeeth has a unique deity name and associated Bhairava.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon">🗺️</div>
+                    <h3>Spread Across Nations</h3>
+                    <p>The 51 Shaktipeeths span India, Bangladesh, Nepal, Pakistan, Sri Lanka, Tibet, and beyond — forming a sacred geography that transcends modern borders and unites devotees across the subcontinent.</p>
+                </div>
+                <div class="about-card glass-card">
+                    <div class="about-icon">🔥</div>
+                    <h3>Living Traditions</h3>
+                    <p>From Navratri celebrations to Durga Puja, these sites remain vibrant centers of worship. Millions of devotees visit annually, carrying forward traditions that are over 5,000 years old.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shaktipeeths Gallery Section -->
+    <section id="shaktipeeths" class="section peeths-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Explore Sacred Sites</span>
+                <h2 class="section-title">The <span class="highlight">51 Shaktipeeths</span></h2>
+                <p class="section-subtitle">Click on any Shaktipeeth to learn about its divine story and significance</p>
+            </div>
+
+            <!-- Filter Controls -->
+            <div class="filter-controls">
+                <div class="search-box">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                    <input type="text" id="search-input" placeholder="Search Shaktipeeths..." aria-label="Search Shaktipeeths">
+                </div>
+                <div class="filter-tabs">
+                    <button class="filter-btn active" data-filter="all">All Sites</button>
+                    <button class="filter-btn" data-filter="india">India</button>
+                    <button class="filter-btn" data-filter="bangladesh">Bangladesh</button>
+                    <button class="filter-btn" data-filter="nepal">Nepal</button>
+                    <button class="filter-btn" data-filter="pakistan">Pakistan</button>
+                    <button class="filter-btn" data-filter="other">Others</button>
+                </div>
+            </div>
+
+            <!-- Shaktipeeth Grid -->
+            <div class="peeths-grid" id="peeths-grid">
+                <!-- Cards will be injected by JavaScript -->
+            </div>
+
+            <div class="load-more-container" id="load-more-container">
+                <button class="btn btn-primary" id="load-more-btn">
+                    <span>Show More Shaktipeeths</span>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mythology Section -->
+    <section id="mythology" class="section mythology-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">The Sacred Legend</span>
+                <h2 class="section-title">The Story of <span class="highlight">Sati & Shiva</span></h2>
+                <p class="section-subtitle">The cosmic legend behind the creation of the Shaktipeeths</p>
+            </div>
+            <div class="mythology-timeline">
+                <div class="timeline-item" data-index="1">
+                    <div class="timeline-marker">
+                        <span class="marker-number">01</span>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <h3>The Divine Marriage</h3>
+                        <p>Goddess Sati, daughter of King Daksha, married Lord Shiva against her father's wishes. Their love was cosmic and eternal — a union of consciousness (Shiva) and energy (Shakti) that sustained the universe itself.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-index="2">
+                    <div class="timeline-marker">
+                        <span class="marker-number">02</span>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <h3>Daksha's Grand Yagna</h3>
+                        <p>King Daksha organized a grand fire sacrifice (yagna) and invited all gods and celestial beings — deliberately excluding Lord Shiva and Sati. This was an act of supreme disrespect born from pride and ego.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-index="3">
+                    <div class="timeline-marker">
+                        <span class="marker-number">03</span>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <h3>Sati's Supreme Sacrifice</h3>
+                        <p>Unable to bear the insult to her beloved husband, Sati attended the yagna uninvited. When Daksha publicly humiliated Shiva, Sati immolated herself in the sacred fire — an act of devotion that shook the three worlds.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-index="4">
+                    <div class="timeline-marker">
+                        <span class="marker-number">04</span>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <h3>Shiva's Cosmic Grief</h3>
+                        <p>Grief-stricken and enraged, Lord Shiva picked up Sati's body and began his Tandava — the dance of cosmic destruction. As he wandered the universe in anguish, the world trembled under his sorrow.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-index="5">
+                    <div class="timeline-marker">
+                        <span class="marker-number">05</span>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <h3>Vishnu's Sudarshan Chakra</h3>
+                        <p>To stop the destruction and bring Shiva peace, Lord Vishnu used his Sudarshan Chakra to dismember Sati's body. The 51 pieces fell across the Indian subcontinent, each spot becoming a sacred Shaktipeeth.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-index="6">
+                    <div class="timeline-marker">
+                        <span class="marker-number">06</span>
+                    </div>
+                    <div class="timeline-content glass-card">
+                        <h3>The Sacred Sites Are Born</h3>
+                        <p>Each place where a body part fell became imbued with divine feminine energy. Temples arose at these spots, each with a unique form of the Goddess (Shakti) and a guardian form of Shiva (Bhairava), creating 51 Shaktipeeths.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Travel Guide Section -->
+    <section id="travel" class="section travel-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Plan Your Yatra</span>
+                <h2 class="section-title">Travel <span class="highlight">Guide & Tips</span></h2>
+                <p class="section-subtitle">Everything you need to plan your sacred pilgrimage</p>
+            </div>
+            <div class="travel-grid">
+                <div class="travel-card glass-card">
+                    <div class="travel-card-icon">🗓️</div>
+                    <h3>Best Time to Visit</h3>
+                    <p>Most Shaktipeeths are best visited during <strong>October to March</strong>. Special festivals like Navratri (twice a year) and Durga Puja see grand celebrations. Hill temples are ideal in summer.</p>
+                    <ul class="travel-tips">
+                        <li>🌸 Chaitra Navratri: March–April</li>
+                        <li>🍂 Sharad Navratri: September–October</li>
+                        <li>🏔️ Mountain temples: April–June</li>
+                        <li>☀️ Plains temples: October–February</li>
+                    </ul>
+                </div>
+                <div class="travel-card glass-card">
+                    <div class="travel-card-icon">🎒</div>
+                    <h3>What to Carry</h3>
+                    <p>Pack wisely for a comfortable spiritual journey. Many temples are in remote areas requiring trekking.</p>
+                    <ul class="travel-tips">
+                        <li>👕 Modest and comfortable clothing</li>
+                        <li>👟 Sturdy walking shoes</li>
+                        <li>🧴 Sunscreen and basic medicines</li>
+                        <li>📿 Offerings: flowers, coconut, vermilion</li>
+                        <li>💧 Reusable water bottle</li>
+                        <li>📱 Offline maps (limited connectivity)</li>
+                    </ul>
+                </div>
+                <div class="travel-card glass-card">
+                    <div class="travel-card-icon">🚂</div>
+                    <h3>How to Reach</h3>
+                    <p>Each Shaktipeeth has varied accessibility. Plan your transport based on the location.</p>
+                    <ul class="travel-tips">
+                        <li>✈️ Major airports: Delhi, Kolkata, Guwahati</li>
+                        <li>🚂 Indian Railways connects most cities</li>
+                        <li>🚌 State transport buses to temple towns</li>
+                        <li>🚖 Shared taxis for mountainous areas</li>
+                        <li>🚶 Trekking required for some remote sites</li>
+                    </ul>
+                </div>
+                <div class="travel-card glass-card">
+                    <div class="travel-card-icon">⚠️</div>
+                    <h3>Important Guidelines</h3>
+                    <p>Respect local customs and traditions for a meaningful spiritual experience.</p>
+                    <ul class="travel-tips">
+                        <li>🙏 Dress modestly, cover head where required</li>
+                        <li>📵 Photography may be restricted inside</li>
+                        <li>🚫 Leather items prohibited in many temples</li>
+                        <li>🕐 Check temple timings before visiting</li>
+                        <li>📋 Some temples require special permits</li>
+                        <li>🌿 Maintain cleanliness of the sacred site</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Map Section -->
+    <section id="map-section" class="section map-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Sacred Geography</span>
+                <h2 class="section-title">Shaktipeeth <span class="highlight">Map</span></h2>
+                <p class="section-subtitle">An overview of major Shaktipeeth locations across the subcontinent</p>
+            </div>
+            <div class="map-container glass-card">
+                <div class="map-placeholder" id="india-map">
+                    <svg viewBox="0 0 800 700" class="india-map-svg" id="india-map-svg">
+                        <!-- Simplified India map outline -->
+                        <path class="map-outline" d="M350,50 L420,45 L480,60 L520,55 L560,80 L580,120 L600,100 L640,110 L660,90 L680,100 L690,140 L670,180 L680,220 L660,250 L670,280 L650,310 L660,340 L640,370 L620,360 L600,380 L580,370 L560,400 L540,420 L520,440 L500,460 L480,500 L460,520 L440,550 L420,580 L400,600 L380,610 L360,590 L340,560 L330,530 L310,500 L300,470 L280,440 L260,410 L250,380 L240,350 L220,320 L210,290 L200,260 L210,230 L230,200 L250,170 L270,150 L290,120 L310,100 L330,70 Z" fill="none" stroke="url(#mapGradient)" stroke-width="2"/>
+                        <defs>
+                            <linearGradient id="mapGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#FF6B35;stop-opacity:0.8"/>
+                                <stop offset="100%" style="stop-color:#FFD700;stop-opacity:0.8"/>
+                            </linearGradient>
+                            <radialGradient id="dotGlow">
+                                <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1"/>
+                                <stop offset="100%" style="stop-color:#FF6B35;stop-opacity:0"/>
+                            </radialGradient>
+                        </defs>
+                        <!-- Map dots for major Shaktipeeths -->
+                    </svg>
+                    <div class="map-legend">
+                        <div class="legend-item"><span class="legend-dot major"></span> Major Shaktipeeth</div>
+                        <div class="legend-item"><span class="legend-dot adi"></span> Adi Shaktipeeth</div>
+                        <div class="legend-item"><span class="legend-dot siddha"></span> Siddha Shaktipeeth</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter / Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="contact-wrapper glass-card">
+                <div class="contact-content">
+                    <span class="section-badge">Stay Connected</span>
+                    <h2 class="section-title">Begin Your <span class="highlight">Spiritual Journey</span></h2>
+                    <p>Subscribe to receive curated Shaktipeeth travel guides, festival calendars, and spiritual stories delivered to your inbox.</p>
+                </div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="user-name" placeholder="Your Name" required aria-label="Your Name">
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="user-email" placeholder="Your Email" required aria-label="Your Email">
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="subscribe-btn">
+                        <span>Subscribe to Updates</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                    </button>
+                    <p class="form-note">🙏 We respect your privacy. Unsubscribe anytime.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="nav-logo">
+                        <span class="logo-icon">🕉️</span>
+                        <span class="logo-text">ShaktiPeeth <span class="logo-subtitle">Darshan</span></span>
+                    </a>
+                    <p>Your comprehensive guide to the sacred Shaktipeeths — ancient pilgrimage sites dedicated to the Divine Goddess Shakti.</p>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Quick Links</h4>
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#shaktipeeths">Shaktipeeths</a>
+                    <a href="#mythology">Mythology</a>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Resources</h4>
+                    <a href="#travel">Travel Guide</a>
+                    <a href="#map-section">Map</a>
+                    <a href="#contact">Newsletter</a>
+                    <a href="#">FAQ</a>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Connect</h4>
+                    <a href="#">Instagram</a>
+                    <a href="#">YouTube</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">Facebook</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 ShaktiPeeth Darshan. Made with 🙏 for devotees worldwide.</p>
+                <p class="footer-sanskrit">॥ यत्र नार्यस्तु पूज्यन्ते रमन्ते तत्र देवताः ॥</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Detail Modal -->
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal glass-card" id="detail-modal">
+            <button class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+            <div class="modal-body" id="modal-body">
+                <!-- Content injected by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+    </button>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
